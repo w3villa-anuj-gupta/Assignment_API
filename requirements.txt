@@ -1,0 +1,4 @@
+Flask==3.0.0
+requests==2.31.0
+graphene==2.1.9
+Flask-GraphQL==2.0.1
