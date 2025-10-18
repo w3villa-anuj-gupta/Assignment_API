@@ -75,6 +75,8 @@ You can access the interactive GraphiQL interface by opening `http://localhost:4
 **Query Parameters:**
 - `limit` (optional): Number of Pokémon to fetch (default: 10, range: 1-1000)
 
+![alt text](image.png)
+
 **Example Request:**
 ```bash
 curl "http://localhost:3000/pokemons?limit=5"
@@ -94,6 +96,8 @@ curl "http://localhost:3000/pokemons?limit=5"
   ]
 }
 ```
+
+![alt text](<Screenshot from 2025-10-18 17-38-58.png>)
 
 **Error Response (400):**
 ```json
@@ -160,7 +164,6 @@ query {
   getAllPokemons(limit: 5)
 }
 ```
-
 **Response:**
 ```json
 {
@@ -175,6 +178,7 @@ query {
   }
 }
 ```
+![alt text](image-1.png)
 
 ---
 
@@ -212,6 +216,7 @@ query {
   }
 }
 ```
+![alt text](image-2.png)
 
 **Error Response:**
 ```json
